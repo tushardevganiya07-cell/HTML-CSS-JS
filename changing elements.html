@@ -1,0 +1,38 @@
+<html>
+<head>
+<meta char get="utf-8">
+<title>example of changing element's width using css media quaries </title>
+<style type="text/css">
+.conteiner {
+	maegin:0 auto;
+background=#ceceff;
+box-sizing:border-box;
+}
+/*mobile phones(portrait and landscape)-------*/
+@media screen and (max-width:500px){
+.container {
+background-color:green;
+width:100%;
+padding:5px 10px;
+}
+/*tablets and i pads(portrait and landscape)------*/
+@media screen and (min-width501px)and(max-width:1023px){
+.container{
+width:750px;
+padding:5px 10px;
+}
+}
+/*low resolution desktop and laptop-----*/
+@media screen and (min-width:1024px){
+.container{
+	width:1200px;
+	padding:5px 20px;
+</style>
+</head>
+<body>
+	<div class="container">
+		<p> i m studing in sarvodaya college</p>
+<p>i m studing in sarvodaya college under saurashtra university</p>
+</div>
+</body>
+</html>
